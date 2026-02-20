@@ -1,0 +1,154 @@
+*{
+
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+header{
+    background-color: #f0f0f0;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+    display: flex;
+
+}
+.logo{
+    text-decoration: none;
+    font-size: 1.8em;
+    color: #3a6cf4;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.navigation a{
+    text-decoration: none;
+    font-size: 1.1em;
+    color: #3a6cf4;
+    padding-left: 30px;
+    font-weight: 500;
+}
+.navigation a:hover{
+    color: #601cfc;
+}
+section{
+    padding: 100px 200px;
+}
+.main{
+    
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    min-height:  100vh; 
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+    background-color: #050a28;
+    
+    
+
+}
+
+
+.hero *{
+    position: relative;
+    z-index: 1;
+}
+.photo{
+
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: 40px;
+    margin-top: 40px;
+    border: 6px solid #4ea8ff;
+    box-shadow: 0 0 40px #4ea8ff;
+}
+
+
+
+
+
+
+
+.main h2{
+    color: #fff;
+    font-size: 1.4em;
+    font-weight: 500;
+
+}
+.main h2 span{
+    display: inline-block;
+    margin-top: 10px;
+    color: #4e9eff;
+    font-size: 3em;
+    font-weight: 600;
+
+
+}
+.main h3{
+    color: #fff;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.main-btn{
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+
+}
+.main-btn:hover{
+    background-color: #0a49f6;
+    transform: scale(1,1);
+}
+
+.social-icons a{
+    color: #fff;
+    font-size: 1.7em;
+    padding-right: 30px;
+
+}
+.skills{
+    padding: 50px 20px;
+    text-align: center;
+}
+.skills h2{
+    font-size: 40px;
+    color: #2f5bd3;
+
+}
+.skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.skills{
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px;
+    font-weight: bold;
+
+}
+.skills-container .skills:hover{
+    color: #601cfc;
+}
